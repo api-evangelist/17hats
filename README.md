@@ -80,9 +80,9 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [17Hats Authentication](https://apis.io/security/17hats/17hats-authentication/)
-- [17Hats Domain Security](https://apis.io/security/17hats/17hats-domain-security/)
-- [17Hats Vulnerability Disclosure](https://apis.io/security/17hats/17hats-vulnerability-disclosure/)
+- [17hats Authentication](https://apis.io/security/17hats/17hats-authentication/)
+- [17hats Domain Security](https://apis.io/security/17hats/17hats-domain-security/)
+- [17hats Vulnerability Disclosure](https://apis.io/security/17hats/17hats-vulnerability-disclosure/)
 
 ## Where to find this API
 
@@ -102,16 +102,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 24.9** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 26.3** — thin · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 55.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 13.2 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 40.5 |
-| Access clarity | 44.7 |
+| Access clarity | 51.1 |
 
 **Agent readiness 2.5** — human-only
 
@@ -136,6 +136,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 23.2** — Payments
 
